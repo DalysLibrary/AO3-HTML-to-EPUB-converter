@@ -1,0 +1,21 @@
+name: Build Windows AO3 converter
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install build dependencies
+        run: python -m pip install beautifulsoup4 pyinstaller
+      - name: Build standalone executable
+        run: python -m PyInstaller --clean --onefile --windowed --name AO3-HTML-to-EPUB ao3_epub_gui.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AO3-HTML-to-EPUB-Windows
+          path: dist/AO3-HTML-to-EPUB.exe
