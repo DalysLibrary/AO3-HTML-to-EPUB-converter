@@ -1,8 +1,6 @@
 # AO3 File Converter
 
-**AO3 File Converter** is a simple Windows application for turning HTML stories downloaded from [Archive of Our Own (AO3)](https://archiveofourown.org/) into EPUB ebooks. It can convert a whole folder of stories in one go, without needing an internet connection while converting.
-
-The application has an AO3-inspired red-and-cream interface and is designed for readers who prefer buttons and folder selection over command-line instructions.
+**AO3 File Converter** is a simple Windows application for turning HTML ebook files into EPUB ebooks. It can convert a whole folder of books in one go, without needing an internet connection while converting.
 
 > **Current release: Test Build 3.** EPUB is the only working output format. AZW3, MOBI and PDF appear as planned options but cannot be selected yet.
 
