@@ -1,0 +1,2 @@
+beautifulsoup4>=4.12,<5
+bookport @ git+https://github.com/puretechteam/bookport.git@v0.4.0
